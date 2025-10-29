@@ -1,0 +1,70 @@
+# k=input("enter the value: ")
+# reverse=k[::-1]
+# if( k==reverse ):
+#     print("yes it is palindrome")
+# else:
+#     print("no it is not palindrome")
+
+# p=input("enter the value :")
+# if p == p[::-1]:
+#     print("p is palindrome")
+# else:
+#     print("p is not palindrome")
+
+
+
+
+# y = ["madam", "ada", "ekitike","summer"]
+# for word in y:
+#     if word == word[::-1]:
+#         print(f"{word} is palindrome")
+#     else:
+#         print(f"{word} is not palindrome")
+
+
+# My_list=['mummy','hannah','murder for a jar of red rum','mom','seagull','tomato','no lemon','no melon','some men interpret nine memos','madam']
+# for x in My_list:
+#     if x == x[::-1]:
+#         print(f"{x} is palindrome")
+#     else:
+#         print(f"{x} is not palindrome")
+
+import time
+
+list1=[]
+list2=[]
+while True:
+   item = input("Add an item to list1: ")
+   list1.append(item)
+
+   
+   is_done = input("Are you through? (YES/NO): ")
+   if is_done == "YES":
+      break
+   print("this is (list1)",list1)
+
+while True:
+   item = input("Add an item to list2: ")
+   list2.append(item)
+
+   is_done = input("Are you through? (YES/NO): ")
+   if is_done == "YES":
+      break
+   print("this is (list2)",list2)
+
+if len(list1) == len(list2):
+   print( 'lengths match. Proceeding')
+   dots = [".",".","."]
+   for i in dots:
+      print(i)
+      time.sleep(1)
+else:
+   print("length of lists don't match" )
+
+   dict1=dict(zip(list1,list2))
+   print(dict1)
+
+
+
+
+
