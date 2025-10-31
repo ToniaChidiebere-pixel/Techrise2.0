@@ -158,14 +158,7 @@
 #         print()
 # left_triangle(6)
 
-#QUESTION 2
-# def inv_right_angle(n):
-#     print("\nInverted Right Triangle:")
-#     for i in range(n):
-#         for j in range(n-i):
-#             print('* ',end='')
-#         print()
-# inv_right_angle(6)
+#inv_right_angle(6)
 
 #QUESTION 3
 # def right_aligned_triangle(n):
@@ -179,12 +172,13 @@
 # right_aligned_triangle(6)
 
 #QUESTION 4
-def inverted_right_aligned_triangle(n):
-    print("\nInverted Right Aligned Triangle")
-    for i in range(n,0,-1):
-        for j in range(n-1):
-            print(" ",end="")
-        for k in range(i):
-            print("* ",end="")
-        print()
-inverted_right_aligned_triangle(6)
+# def inverted_right_aligned_triangle(n):
+#     print("\nInverted Right Aligned Triangle")
+#     for i in range(n,0,-1):
+#         for j in range(n-1):
+#             print(" ",end="")
+#         for k in range(i):
+#             print("* ",end="")
+#         print()
+# inverted_right_aligned_triangle(6)
+

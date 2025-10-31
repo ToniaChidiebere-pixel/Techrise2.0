@@ -65,8 +65,9 @@
 #         print("#",end=' ')
 #     print()   # this print() is for it to go to a new line
 
-def get_age(Name):
-    '''this functions gets your age'''
-    user_age=input("How old are you? ") #gets users age
-    return f'{Name}, you are {user_age} old.'
-#print(get_age("Chima"))
+# def get_age(Name):
+#     '''this functions gets your age'''
+#     user_age=input("How old are you? ") #gets users age
+#     return f'{Name}, you are {user_age} old.'
+# #print(get_age("Chima"))
+
